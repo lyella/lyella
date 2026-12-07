@@ -6,14 +6,6 @@
 
 <br/>
 
-⚡ **Class**: Frontend Developer  <br/>
-💻 **Moveset**: HTML • CSS • JavaScript • TypeScript • Bootstrap • Tailwind • PUG • React • Vue • GSAP • .NET • WordPress • Umbraco  <br/>
-📍 **Region**: PH<br/>
-👟 **Training**: Fun runs • Pickleball<br/>
-🎒 **Inventory**: Paper • Pen • Licorice Candies • Coke Zero • iPhone • e-reader • PS Vita
-
-<br/>
-
 <br/>
 
 <div align="center">
