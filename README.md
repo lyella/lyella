@@ -1,6 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/255.gif" width="35" alt="Torchic" />
-  <br/>
+ <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/132.gif" width="50" alt="Ditto"/>  <br/>
   <i>sometimes i run, sometimes i hide, sometimes i debug</i>
 </div>
 
@@ -11,9 +10,3 @@
   <a href="https://www.linkedin.com/in/lyella/"><img src="https://img.shields.io/badge/LinkedIn-in/lyella-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </div>
 <br/>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/183.gif" width="50" alt="Marill"/>
-  <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/172.gif" width="50" alt="Pichu"/>
-  <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/132.gif" width="50" alt="Ditto"/>
-</div>
